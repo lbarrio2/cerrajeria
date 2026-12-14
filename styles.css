@@ -29,7 +29,7 @@ a { color: inherit; }
   border-bottom: 1px solid rgba(8, 28, 50, .18);
 }
 .brand { display: flex; align-items: center; text-decoration: none; }
-.brand-logo { display: block; width: 95px; height: 64px; object-fit: contain; }
+.brand-logo { display: block; width: 110px; height: 74px; object-fit: contain; }
 .header-call {
   display: inline-flex;
   align-items: center;
@@ -273,7 +273,7 @@ h1, h2, h3, p { margin-top: 0; }
 
 @media (max-width: 760px) {
   .site-header { min-height: 78px; padding: 12px 20px; }
-  .brand-logo { width: 72px; height: 48px; }
+  .brand-logo { width: 84px; height: 56px; }
   .header-call { flex-direction: column; align-items: flex-end; gap: 4px; font-size: 10px; }
   .header-call span { padding: 0; border: 0; font-size: 13px; }
   .hero { min-height: 600px; }
