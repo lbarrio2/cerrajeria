@@ -69,8 +69,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
     linear-gradient(115deg, rgba(10, 30, 43, .1) 0%, #0a1e2b 59%, rgba(10, 30, 43, .18) 100%);
 }
 .door-illustration {
-  --handle-x: 78%;
-  --handle-y: 70%;
+  --handle-x: 88%;
+  --handle-y: 58%;
   position: absolute;
   z-index: -1;
   top: 8%;
@@ -101,7 +101,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   width: 2%;
   min-width: 6px;
   max-width: 9px;
-  height: 8%;
+  height: 14%;
   transform: translateX(-50%);
   background: linear-gradient(90deg, #a85e37, #f0bf91 48%, #b97848 78%, #f0bf91);
   border-radius: 99px;
@@ -395,9 +395,9 @@ h1, h2, h3, p { margin-top: 0; }
   .header-nav { order: 3; width: 100%; justify-content: center; gap: 34px; margin: -1px 0 7px; }
   .header-nav a { font-size: 13px; }
   .hero { min-height: 630px; }
-  .door-illustration { --handle-x: 22%; --handle-y: 64%; top: 9%; right: -17%; width: 56vw; height: 70%; }
+  .door-illustration { --handle-x: 22%; --handle-y: 55%; top: 9%; right: -17%; width: 56vw; height: 70%; }
   .door-mat { right: 31%; }
-  .door-bar-handle { height: 10%; }
+  .door-bar-handle { height: 16%; }
   .door-illustration::before { opacity: .45; }
   .hero-inner { min-height: 545px; padding: 61px 24px 122px; align-items: flex-start; }
   .hero-copy { max-width: 530px; }
