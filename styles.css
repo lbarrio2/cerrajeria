@@ -73,7 +73,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   z-index: -1;
   top: 8%;
   right: 7%;
-  width: min(38vw, 460px);
+  width: min(32vw, 390px);
   height: 72%;
   pointer-events: none;
 }
@@ -350,7 +350,7 @@ h1, h2, h3, p { margin-top: 0; }
 .about-service-card p { margin: 0; color: #586879; font-size: 14px; line-height: 1.65; }
 
 @media (max-width: 850px) {
-  .door-illustration { right: 3%; width: 37vw; }
+  .door-illustration { right: 3%; width: 30vw; }
   .door-illustration::before {
     opacity: .7;
   }
@@ -368,7 +368,8 @@ h1, h2, h3, p { margin-top: 0; }
   .header-nav { order: 3; width: 100%; justify-content: center; gap: 34px; margin: -1px 0 7px; }
   .header-nav a { font-size: 13px; }
   .hero { min-height: 630px; }
-  .door-illustration { top: 9%; right: -17%; width: 70vw; height: 70%; }
+  .door-illustration { top: 9%; right: -17%; width: 56vw; height: 70%; }
+  .door-mat { right: 31%; }
   .door-illustration::before { opacity: .45; }
   .hero-inner { min-height: 545px; padding: 61px 24px 122px; align-items: flex-start; }
   .hero-copy { max-width: 530px; }
