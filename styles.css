@@ -77,6 +77,8 @@ button, a { -webkit-tap-highlight-color: transparent; }
   border-radius: 210px 210px 12px 12px;
   background:
     radial-gradient(circle at 78% 56%, #f0bf91 0 4px, #b97848 5px 8px, transparent 9px),
+    linear-gradient(#b97848 0 0) 12.5% 30% / 4% 8% no-repeat,
+    linear-gradient(#b97848 0 0) 12.5% 70% / 4% 8% no-repeat,
     linear-gradient(0deg, transparent 17%, rgba(255,255,255,.12) 17.2% 17.5%, transparent 17.7% 82.3%, rgba(255,255,255,.1) 82.5% 82.8%, transparent 83%),
     linear-gradient(90deg, transparent 12%, rgba(255,255,255,.11) 12.2% 12.5%, transparent 12.7% 87.3%, rgba(255,255,255,.09) 87.5% 87.8%, transparent 88%),
     radial-gradient(ellipse at 68% 32%, rgba(241, 190, 145, .2), transparent 48%),
