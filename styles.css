@@ -74,7 +74,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   top: 8%;
   right: 7%;
   width: min(38vw, 460px);
-  height: 76%;
+  height: 72%;
   pointer-events: none;
 }
 .door-illustration::before {
@@ -96,9 +96,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .door-mat {
   position: absolute;
   right: 19%;
-  bottom: -4px;
+  top: calc(100% + 4px);
   width: 62%;
-  height: clamp(34px, 4vw, 46px);
+  height: clamp(28px, 2.5vw, 32px);
   display: grid;
   place-items: center;
   color: #fff1e5;
@@ -368,7 +368,7 @@ h1, h2, h3, p { margin-top: 0; }
   .header-nav { order: 3; width: 100%; justify-content: center; gap: 34px; margin: -1px 0 7px; }
   .header-nav a { font-size: 13px; }
   .hero { min-height: 630px; }
-  .door-illustration { top: 9%; right: -17%; width: 70vw; height: 67%; }
+  .door-illustration { top: 9%; right: -17%; width: 70vw; height: 70%; }
   .door-illustration::before { opacity: .45; }
   .hero-inner { min-height: 545px; padding: 61px 24px 122px; align-items: flex-start; }
   .hero-copy { max-width: 530px; }
