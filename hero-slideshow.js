@@ -19,6 +19,11 @@ document.querySelectorAll(".hero-slideshow").forEach((carousel) => {
     slides[current].setAttribute("aria-hidden", "false");
   }
 
+  slides.forEach((slide) => {
+    const image = slide.querySelector("img");
+    if (image) image.setAttribute("draggable", "false");
+  });
+
   function syncPlayback() {
     const shouldPause = manuallyPaused || pointerInside || focusInside || document.hidden;
     if (shouldPause && timer !== null) {
@@ -40,13 +45,17 @@ document.querySelectorAll(".hero-slideshow").forEach((carousel) => {
     }
     syncPlayback();
   });
-  carousel.addEventListener("pointerenter", () => {
-    pointerInside = true;
-    syncPlayback();
+  carousel.addEventListener("pointerenter", (event) => {
+    if (event.pointerType !== "touch") {
+      pointerInside = true;
+      syncPlayback();
+    }
   });
-  carousel.addEventListener("pointerleave", () => {
-    pointerInside = false;
-    syncPlayback();
+  carousel.addEventListener("pointerleave", (event) => {
+    if (event.pointerType !== "touch") {
+      pointerInside = false;
+      syncPlayback();
+    }
   });
   carousel.addEventListener("focusin", () => {
     focusInside = true;
